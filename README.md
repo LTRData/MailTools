@@ -119,3 +119,11 @@ dotnet Release/net10.0/dnsreport.dll report.xml report.xml.gz
 ```
 
 Supported inputs are `.xml`, `.zip` (first XML entry), `.gz`, `.z` (Deflate) and, on modern .NET builds, `.br` (Brotli). The tool prints the reporting organization, date range and per-source results. It pauses for Enter when output is not redirected.
+
+## License
+
+Original source code and documentation by LTR Data are licensed under the [MIT License](LICENSE). Existing copyright notices remain applicable. Third-party code, assets, binaries and dependencies are not relicensed by this grant and retain their own terms.
+
+`emlextr/Interop.ADODB.dll` and `emlextr/Interop.CDO.dll` are generated managed COM interop assemblies, produced using .NET Framework COM interop tooling and checked in intentionally for use by both .NET Framework and modern .NET builds without regenerating the import assemblies. They do not contain the underlying ADODB or CDO COM implementations, which must be available at runtime. The MIT grant for the original project code does not change the terms applicable to imported type information or the underlying COM components.
+
+The legacy .NET runtime DLLs in `lib/netcore50/` are a separate category of bundled dependencies and are not relicensed by this grant. Their exact original versions, provenance and redistribution terms have not been independently verified.
