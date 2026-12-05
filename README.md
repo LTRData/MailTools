@@ -2,6 +2,8 @@
 
 Command-line utilities for sending and retrieving email, inspecting POP3 mailboxes, extracting message attachments and summarizing DMARC aggregate reports.
 
+Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTING.md](CONTRIBUTING.md), [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## Tools
 
 | Tool | Purpose | Requirements and behavior |
