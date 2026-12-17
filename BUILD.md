@@ -1,6 +1,6 @@
 # Building and verifying MailTools
 
-Use the .NET 10 SDK and an IDE/MSBuild that understands MailTools.slnx. All six projects declare net8.0, net9.0 and net10.0. Legacy targets differ: mailout net46/netstandard2.0; smtpsend net35/net40/netstandard2.0; pop3recv and pop3mgr net20/net40/netstandard2.0; emlextr net35/net40; dnsreport netstandard2.1. Install appropriate Framework reference assemblies and runnable runtime; .NET Standard is not a standalone runtime.
+Use a .NET SDK that supports net11.0 and an IDE/MSBuild that understands MailTools.slnx. All six projects declare net10.0 and net11.0. Legacy targets differ: mailout net46/netstandard2.0; smtpsend net35/net40/netstandard2.0; pop3recv and pop3mgr net20/net40/netstandard2.0; emlextr net35/net40; dnsreport netstandard2.1. Install appropriate Framework reference assemblies and runnable runtime; .NET Standard is not a standalone runtime.
 
 ```sh
 dotnet build mailout/mailout.csproj -c Release -f net10.0

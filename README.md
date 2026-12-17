@@ -17,7 +17,7 @@ Development guidance: [AGENTS.md](AGENTS.md), [BUILD.md](BUILD.md), [CONTRIBUTIN
 
 ## Build and runtime requirements
 
-Use the .NET 10 SDK for the current source tree. All six projects have `net8.0`, `net9.0` and `net10.0` targets. Build an individual tool for one framework, for example:
+Use a .NET SDK that supports `net11.0` for the current source tree. All six projects declare `net10.0` and `net11.0` targets. Build an individual tool for one framework, for example:
 
 ```sh
 dotnet build mailout/mailout.csproj -c Release -f net10.0
